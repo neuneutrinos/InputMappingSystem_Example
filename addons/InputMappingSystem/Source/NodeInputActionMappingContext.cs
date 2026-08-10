@@ -84,11 +84,6 @@ public partial class NodeInputActionMappingContext : Node
         if (@event.IsEcho()) return;
         foreach (var am in ActiveMapping)
         {
-            var evt = @event as InputEventKey;
-            {
-                if (evt == null) break;
-                GD.Print("inputkey= ",evt.ShiftPressed,',',evt.PhysicalKeycode,":",evt.Pressed?"Pressed":"Released");
-            }
             foreach (var ni in Mapping[am].GetNamedInputActionsByEvent(@event))
             {
                 EmitSignalOnActionTriggered(Mapping[am],ni,Time.GetTicksMsec()/1000f);
