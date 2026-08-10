@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dy7dgq5ehhqbb"]
 
-[ext_resource type="Script" uid="uid://clpftaevimra3" path="res://Test/character_test.gd" id="1_57w5l"]
+[ext_resource type="Script" uid="uid://clpftaevimra3" path="res://addons/InputMappingSystem/Test/character_test.gd" id="1_57w5l"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_18urw"]
 radial_segments = 16

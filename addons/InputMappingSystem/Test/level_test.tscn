@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://mpi18fp51pxn"]
 
-[ext_resource type="PackedScene" uid="uid://dy7dgq5ehhqbb" path="res://Test/character_test.tscn" id="1_oplw7"]
-[ext_resource type="Script" uid="uid://b2fiq03h7082e" path="res://addons/InputMappingSystem/Source/NodeInputActionMappingContext.cs" id="2_6j81f"]
-[ext_resource type="Resource" uid="uid://dbxkv514cuacc" path="res://Test/Input/mapping/MovementMapping.tres" id="3_371pr"]
+[ext_resource type="PackedScene" uid="uid://dy7dgq5ehhqbb" path="res://addons/InputMappingSystem/Test/character_test.tscn" id="1_3207p"]
+[ext_resource type="Script" uid="uid://b2fiq03h7082e" path="res://addons/InputMappingSystem/Source/NodeInputActionMappingContext.cs" id="2_bqib3"]
+[ext_resource type="Resource" uid="uid://dbxkv514cuacc" path="res://addons/InputMappingSystem/Test/Input/mapping/MovementMapping.tres" id="3_rt1q8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_oplw7"]
 sky_top_color = Color(0.37659633, 0.57699955, 0.81731826, 1)
@@ -35,6 +35,9 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 directional_shadow_max_distance = 24.0
 
+[node name="Camera3D" type="Camera3D" parent="." unique_id=694963738]
+transform = Transform3D(1, 0, 0, 0, 0.7713659, 0.63639194, 0, -0.63639194, 0.7713659, 0, 8.027035, 11.842235)
+
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=109098380]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 
@@ -46,16 +49,12 @@ mesh = SubResource("PlaneMesh_18urw")
 shape = SubResource("BoxShape3D_371pr")
 debug_fill = false
 
-[node name="CharacterTest" parent="." unique_id=1979423521 instance=ExtResource("1_oplw7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1183262, 0)
-
-[node name="Camera3D" type="Camera3D" parent="." unique_id=694963738]
-transform = Transform3D(1, 0, 0, 0, 0.7713659, 0.63639194, 0, -0.63639194, 0.7713659, 0, 8.027035, 11.842235)
+[node name="CharacterTest" parent="." unique_id=1979423521 instance=ExtResource("1_3207p")]
 
 [node name="NodeInputActionMappingContext" type="Node" parent="." unique_id=1519792821]
-script = ExtResource("2_6j81f")
+script = ExtResource("2_bqib3")
 Mapping = Dictionary[StringName, Object]({
-&"aa": ExtResource("3_371pr")
+&"aa": ExtResource("3_rt1q8")
 })
 metadata/_custom_type_script = "uid://b2fiq03h7082e"
 

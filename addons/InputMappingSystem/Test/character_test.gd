@@ -21,10 +21,10 @@ func _ready() -> void:
 
 func get_input_direction()->Vector3:
 	var v:Vector3
-	v+=Vector3.FORWARD*int(move_state&MoveState.FORWARD !=0)
-	v+=Vector3.BACK*int(move_state&MoveState.BACKWARD !=0)
-	v+=Vector3.LEFT*int(move_state&MoveState.LEFT !=0)
-	v+=Vector3.RIGHT*int(move_state&MoveState.RIGHT !=0)
+	v+=Vector3.FORWARD	* int(move_state&MoveState.FORWARD !=0)
+	v+=Vector3.BACK		* int(move_state&MoveState.BACKWARD !=0)
+	v+=Vector3.LEFT		* int(move_state&MoveState.LEFT !=0)
+	v+=Vector3.RIGHT	* int(move_state&MoveState.RIGHT !=0)
 	return v.normalized()
 
 func _physics_process(delta: float) -> void:
