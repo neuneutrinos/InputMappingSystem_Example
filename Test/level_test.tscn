@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://mpi18fp51pxn"]
 
-[ext_resource type="PackedScene" uid="uid://dy7dgq5ehhqbb" path="res://addons/InputMappingSystem/Test/character_test.tscn" id="1_3207p"]
+[ext_resource type="PackedScene" uid="uid://dy7dgq5ehhqbb" path="res://Test/character_test.tscn" id="1_3207p"]
 [ext_resource type="Script" uid="uid://b2fiq03h7082e" path="res://addons/InputMappingSystem/Source/NodeInputActionMappingContext.cs" id="2_bqib3"]
-[ext_resource type="Resource" uid="uid://dbxkv514cuacc" path="res://addons/InputMappingSystem/Test/Input/mapping/MovementMapping.tres" id="3_rt1q8"]
+[ext_resource type="Resource" uid="uid://dbxkv514cuacc" path="res://Test/Input/mapping/MovementMapping.tres" id="3_rt1q8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_oplw7"]
 sky_top_color = Color(0.37659633, 0.57699955, 0.81731826, 1)
@@ -51,10 +51,10 @@ debug_fill = false
 
 [node name="CharacterTest" parent="." unique_id=1979423521 instance=ExtResource("1_3207p")]
 
-[node name="NodeInputActionMappingContext" type="Node" parent="." unique_id=1519792821]
+[node name="NodeInputActionMappingContext" type="Node" parent="." unique_id=1296786985]
 script = ExtResource("2_bqib3")
 Mapping = Dictionary[StringName, Object]({
-&"aa": ExtResource("3_rt1q8")
+&"move_mapping": ExtResource("3_rt1q8")
 })
 metadata/_custom_type_script = "uid://b2fiq03h7082e"
 
