@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="NamedInputAction" format=3 uid="uid://1032lfrvn3qd"]
+
+[ext_resource type="Script" uid="uid://bf28c5q2sf6hs" path="res://addons/InputMappingSystem/Source/NamedInputAction.cs" id="1_qnv8c"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_qnv8c"]
+device = -1
+pressed = true
+physical_keycode = 83
+unicode = 115
+
+[resource]
+script = ExtResource("1_qnv8c")
+Event = SubResource("InputEventKey_qnv8c")
+ActionName = &"move_backward_start"
+metadata/_custom_type_script = "uid://bf28c5q2sf6hs"

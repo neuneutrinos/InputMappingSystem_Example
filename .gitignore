@@ -1,0 +1,37 @@
+# Godot
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Godot C# / .NET
+.mono/
+.nuget/
+obj/
+bin/
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+
+# Visual Studio / MSBuild
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / exports
+/build/
+/exports/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

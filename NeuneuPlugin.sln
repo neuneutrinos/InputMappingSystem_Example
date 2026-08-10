@@ -1,0 +1,27 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "neuneuPlugin", "neuneuPlugin.csproj", "{F3B960DF-04BA-4C83-B710-33442DCAD874}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "neunuPlugin.Test", "..\neunuPlugin.Test\neunuPlugin.Test.csproj", "{82154C82-D39A-46F6-A0FC-338B27C88EFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3B960DF-04BA-4C83-B710-33442DCAD874}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3B960DF-04BA-4C83-B710-33442DCAD874}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3B960DF-04BA-4C83-B710-33442DCAD874}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{F3B960DF-04BA-4C83-B710-33442DCAD874}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{F3B960DF-04BA-4C83-B710-33442DCAD874}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{F3B960DF-04BA-4C83-B710-33442DCAD874}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+		{82154C82-D39A-46F6-A0FC-338B27C88EFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82154C82-D39A-46F6-A0FC-338B27C88EFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82154C82-D39A-46F6-A0FC-338B27C88EFA}.ExportDebug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82154C82-D39A-46F6-A0FC-338B27C88EFA}.ExportDebug|Any CPU.Build.0 = Debug|Any CPU
+		{82154C82-D39A-46F6-A0FC-338B27C88EFA}.ExportRelease|Any CPU.ActiveCfg = Debug|Any CPU
+		{82154C82-D39A-46F6-A0FC-338B27C88EFA}.ExportRelease|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+EndGlobal

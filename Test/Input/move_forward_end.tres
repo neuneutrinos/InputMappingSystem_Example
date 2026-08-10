@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="NamedInputAction" format=3 uid="uid://yavl6v80mcae"]
+
+[ext_resource type="Script" uid="uid://bf28c5q2sf6hs" path="res://addons/InputMappingSystem/Source/NamedInputAction.cs" id="1_dq43f"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_dq43f"]
+device = -1
+physical_keycode = 87
+unicode = 122
+
+[resource]
+script = ExtResource("1_dq43f")
+Event = SubResource("InputEventKey_dq43f")
+ActionName = &"move_forward_end"
+IgnoreMeta = true
+metadata/_custom_type_script = "uid://bf28c5q2sf6hs"

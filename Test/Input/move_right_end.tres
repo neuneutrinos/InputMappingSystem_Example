@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="NamedInputAction" format=3 uid="uid://ck674x2loov4r"]
+
+[ext_resource type="Script" uid="uid://bf28c5q2sf6hs" path="res://addons/InputMappingSystem/Source/NamedInputAction.cs" id="1_5sobk"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_5sobk"]
+device = -1
+physical_keycode = 68
+unicode = 100
+
+[resource]
+script = ExtResource("1_5sobk")
+Event = SubResource("InputEventKey_5sobk")
+ActionName = &"move_right_end"
+IgnoreMeta = true
+metadata/_custom_type_script = "uid://bf28c5q2sf6hs"
