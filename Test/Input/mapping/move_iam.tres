@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="InputActionMapping" format=3 uid="uid://bwlyrbj2qkna7"]
+
+[ext_resource type="Resource" uid="uid://d2foq2qmvejoq" path="res://Test/Input/move_backward_end.tres" id="1_3yv6v"]
+[ext_resource type="Resource" uid="uid://1032lfrvn3qd" path="res://Test/Input/move_backward_start.tres" id="2_gxyam"]
+[ext_resource type="Resource" uid="uid://yavl6v80mcae" path="res://Test/Input/move_forward_end.tres" id="3_m6k2w"]
+[ext_resource type="Resource" uid="uid://druhagk6vck6d" path="res://Test/Input/move_forward_start.tres" id="4_6o5gv"]
+[ext_resource type="Resource" uid="uid://dhxihxvwbh7tk" path="res://Test/Input/move_jump_end.tres" id="5_iguut"]
+[ext_resource type="Resource" uid="uid://bwhosocg33wqi" path="res://Test/Input/move_jump_start.tres" id="6_iaa70"]
+[ext_resource type="Resource" uid="uid://ctoqmy1jxnx0l" path="res://Test/Input/move_left_end.tres" id="7_qs7nr"]
+[ext_resource type="Resource" uid="uid://b7rw86uk3ri7t" path="res://Test/Input/move_left_start.tres" id="8_07r23"]
+[ext_resource type="Resource" uid="uid://ck674x2loov4r" path="res://Test/Input/move_right_end.tres" id="9_xidlf"]
+[ext_resource type="Resource" uid="uid://jewoqudpd25" path="res://Test/Input/move_right_start.tres" id="10_nqd68"]
+[ext_resource type="Script" uid="uid://beqd11jm7iqtk" path="res://addons/InputMappingSystem/Source/InputActionMapping.cs" id="11_2lopp"]
+
+[resource]
+script = ExtResource("11_2lopp")
+Mapping = Array[Resource]([ExtResource("1_3yv6v"), ExtResource("2_gxyam"), ExtResource("3_m6k2w"), ExtResource("4_6o5gv"), ExtResource("5_iguut"), ExtResource("6_iaa70"), ExtResource("7_qs7nr"), ExtResource("8_07r23"), ExtResource("9_xidlf"), ExtResource("10_nqd68")])
+MappingName = &"move_iam"
+metadata/_custom_type_script = "uid://beqd11jm7iqtk"

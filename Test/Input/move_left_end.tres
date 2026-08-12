@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="NamedInputAction" format=3 uid="uid://ctoqmy1jxnx0l"]
 
-[ext_resource type="Script" uid="uid://bf28c5q2sf6hs" path="res://addons/InputMappingSystem/Source/NamedInputAction.cs" id="1_dwnfn"]
+[ext_resource type="Script" uid="uid://dgig7hbdmac33" path="res://addons/InputMappingSystem/Source/NamedInputAction.cs" id="1_dwnfn"]
 
 [sub_resource type="InputEventKey" id="InputEventKey_dwnfn"]
 device = -1

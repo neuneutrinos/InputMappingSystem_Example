@@ -24,10 +24,10 @@ var move_state:int
 func _ready() -> void:
 	#activate "mapping_move" input mapping.
 	#deactivate it and the character stop responding.
-	$"../NodeInputActionMappingContext".ActivateMapping(&"mapping_move")
+	$"../NodeInputActionMappingContext".ActivateMapping(&"move_iam")
 
 func get_input_direction()->Vector3:
-	var v:Vector3
+	var v:Vector3=Vector3.ZERO
 	#apply move state
 	v+=Vector3.FORWARD	* int(move_state&MoveState.FORWARD !=0)
 	v+=Vector3.BACK		* int(move_state&MoveState.BACKWARD !=0)
